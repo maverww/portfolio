@@ -6,7 +6,7 @@
 
 | Проект | Что можно посмотреть | Технологии |
 | --- | --- | --- |
-| [SLOY 75](sloy75/README.md) | Интерактивный сайт-концепт механической клавиатуры: цвет корпуса, устройство, тестер клавиш | HTML, CSS, JavaScript |
+| [SLOY 75](sloy75/README.md) | [Живое демо](https://maverww.github.io/portfolio/sloy75/) — цвет корпуса, устройство, тестер клавиш | HTML, CSS, JavaScript |
 | [Gild List Classic](gild-list-classic/README.md) | Пример модуля работы со списками, поиском, кэшем и API; тесты обработки данных | C++23, Geode, CMake |
 | [GD Creator Kit](gd-creator-kit/README.md) | Пример рабочего контекста AI-агента, упаковщика данных уровня и автоматических тестов | Python, AGENTS.md, SKILL.md |
 
