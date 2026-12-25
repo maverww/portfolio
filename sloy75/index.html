@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>SLOY 75 — концепт механической клавиатуры</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="colors.js"></script>
+</head>
+<body id="top">
+<header>
+  <a class="brand" href="#top" aria-label="SLOY 75, в начало">
+    <svg viewBox="0 0 42 38" aria-hidden="true"><path d="M1 27l20 9 20-9-6-3-14 6-14-6zm0-9 20 9 20-9-6-3-14 6-14-6z"/><path fill="#ff5114" d="M1 9l20 9 20-9-20-9z"/></svg>
+    SLOY<sup>75</sup>
+  </a>
+  <nav aria-label="Разделы">
+    <a href="#colors">Цвета</a>
+    <a href="#details">Детали</a>
+    <a href="#specs">Характеристики</a>
+  </nav>
+</header>
+<main>
+  <section class="hero">
+    <div class="intro">
+      <p class="label">Механическая клавиатура</p>
+      <h1>Точность<br>каждого<br>нажатия<span>.</span></h1>
+      <p class="lead">SLOY 75 — компактная механика в алюминиевом корпусе с линейными переключателями.</p>
+      <a class="cta" href="#colors">Изучить SLOY 75
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4l16 16M5 20h15V5" fill="none" stroke="currentColor" stroke-width="2"/></svg>
+      </a>
+    </div>
+    <div class="product variants" role="img" aria-labelledby="model"></div>
+  </section>
+  <div class="rail">
+    <span>01 / 06</span><i></i><span id="model">SLOY 75 — <span id="finish">Графит</span></span>
+  </div>
+  <section id="colors">
+    <div>
+      <p class="label">02 / Цвета</p>
+      <h2>Цвет корпуса</h2>
+      <fieldset>
+        <legend>Выберите цвет клавиатуры</legend>
+        <label><input type="radio" name="color" value="graphite" aria-label="Графит" checked></label>
+        <label><input type="radio" name="color" value="white" aria-label="Тёплый белый"></label>
+        <label><input type="radio" name="color" value="green" aria-label="Тёмно-зелёный"></label>
+      </fieldset>
+      <p id="caption" aria-live="polite">Графит</p>
+    </div>
+    <div class="variants" aria-hidden="true">
+      <img class="active" src="assets/graphite.webp" alt="">
+      <img src="assets/white.webp" alt="">
+      <img src="assets/green.webp" alt="">
+    </div>
+  </section>
+  <section id="details">
+    <p class="label">03 / Детали</p>
+    <h2>Детали, которые<br>имеют значение</h2>
+    <div class="grid">
+      <figure><div class="macro key"></div><figcaption>Матовые клавиши из PBT</figcaption></figure>
+      <figure><div class="macro switch"></div><figcaption>Линейный переключатель без тактильной ступени</figcaption></figure>
+      <figure><div class="macro case"></div><figcaption>Фрезерованный корпус со снятой фаской</figcaption></figure>
+      <figure><div class="macro dial"></div><figcaption>Регулятор громкости с рифлёной кромкой</figcaption></figure>
+    </div>
+  </section>
+  <section id="assembly">
+    <p class="label">04 / Устройство</p>
+    <h2>Конструкция SLOY 75</h2>
+    <div class="exploded">
+      <div class="drawing" aria-hidden="true">
+        <img src="assets/assembly.webp" width="1254" height="1254" alt="">
+      </div>
+      <div class="layers">
+        <button aria-pressed="true" data-info="Принимают нажатие пальца и передают его на шток переключателя.">Кейкапы</button>
+        <button aria-pressed="false" data-info="Замыкают контакт при нажатии и возвращают клавишу в исходное положение.">Переключатели</button>
+        <button aria-pressed="false" data-info="Удерживает переключатели на одной высоте и не даёт им смещаться.">Монтажная пластина</button>
+        <button aria-pressed="false" data-info="Соединяет переключатели с контроллером, который передаёт сигнал компьютеру.">Печатная плата</button>
+        <button aria-pressed="false" data-info="Объединяет все слои в жёсткую конструкцию и защищает электронику.">Алюминиевый корпус</button>
+        <p aria-live="polite"></p>
+      </div>
+    </div>
+  </section>
+  <section id="test">
+    <p class="label">05 / Тестер</p>
+    <h2>Проверь каждое нажатие</h2>
+    <p id="help">Выбери схему мышью или клавишей Tab и печатай. На телефоне касайся клавиш на экране. Для выхода нажми Tab или выбери область вне схемы.</p>
+    <div id="board" tabindex="0" role="group" aria-label="Тестер клавиатуры" aria-describedby="help"></div>
+    <div class="result">
+      <span>Проверено <output></output></span>
+      <button id="reset">Сбросить</button>
+    </div>
+    <small>Некоторые клавиши и сочетания обрабатывает сама система. Их можно проверить на схеме.</small>
+  </section>
+  <section id="specs">
+    <div class="specs">
+      <div>
+        <p class="label">06 / Характеристики концепта</p>
+        <h2>SLOY 75</h2>
+      </div>
+      <dl>
+        <div><dt>Формат</dt><dd>75 %</dd></div>
+        <div><dt>Корпус</dt><dd>Анодированный алюминий</dd></div>
+        <div><dt>Клавиши</dt><dd>PBT-пластик</dd></div>
+        <div><dt>Переключатели</dt><dd>Механические, линейные</dd></div>
+        <div><dt>Подключение</dt><dd>USB-C</dd></div>
+      </dl>
+    </div>
+    <img src="assets/profile.webp" width="2172" height="724" alt="Вид спереди на профиль клавиш и алюминиевый корпус SLOY 75">
+  </section>
+</main>
+<footer><small>Неофициальная концепция вымышленного продукта для портфолио</small><a href="#top">Наверх ↑</a></footer>
+  <script src="tester.js"></script>
+</body>
+</html>
